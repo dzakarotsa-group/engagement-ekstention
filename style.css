@@ -1,0 +1,27 @@
+/* ER di grid (profil) */
+.er-grid {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #00ff9c;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  z-index: 9;
+  pointer-events: none;
+}
+
+/* ER di halaman video (kanan atas layar) */
+.er-badge {
+  position: fixed;
+  top: 88px;      /* aman, tidak nutup UI TikTok */
+  right: 16px;
+  background: rgba(0, 0, 0, 0.85);
+  color: #00ff9c;
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  z-index: 9999;
+  pointer-events: none;
+}

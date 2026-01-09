@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "TikTok ER Intercept",
+  "version": "2.1.0",
+  "description": "ER TikTok via API Intercept (Page Context)",
+  "content_scripts": [
+    {
+      "matches": ["https://www.tiktok.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["inject.js"],
+      "matches": ["https://www.tiktok.com/*"]
+    }
+  ]
+}
